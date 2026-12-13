@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Flament — Independent web developer</title>
+<meta name="description" content="Thomas Flament, independent full-stack web developer and UI/UX: websites, web apps and automation.">
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="assets/fonts/gilda-display-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a110f'/%3E%3Cpath d='M16 2v14c0 7 8 5 8 14' stroke='%23c9a45c' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content" data-fr="Aller au contenu">Skip to content</a>
+
+<header class="bar">
+  <a class="mark" href="#top"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v11c0 6 7 4 7 11"/></svg><span>Thomas Flament</span></a>
+  <nav class="nav" aria-label="Sections"><a href="#work" data-en="Work" data-fr="Réalisations">Work</a><a href="#how" data-en="Process" data-fr="Méthode">Process</a><a href="#about" data-en="About" data-fr="À propos">About</a></nav>
+  <div class="bar-r">
+    <button class="lang" id="lang" type="button" aria-label="Switch language / Changer de langue">
+      <span data-l="en">EN</span><i></i><span data-l="fr">FR</span>
+    </button>
+    <a class="pill" href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
+  </div>
+</header>
+
+<svg class="thread" id="thread" aria-hidden="true" focusable="false">
+  <path id="thread-base" d=""/>
+  <path id="thread-draw" d=""/>
+  <g id="thread-nodes"></g>
+</svg>
+
+<main id="main">
+
+<section class="hero" id="top" data-node>
+  <h1 class="rise" data-en="I build websites and web apps." data-fr="Je crée des sites et des applications web.">I build websites and web apps.</h1>
+  <p class="role rise" data-en="Thomas Flament, full-stack web developer &amp; UI/UX, independent." data-fr="Thomas Flament, développeur web full stack &amp; UI/UX, indépendant.">Thomas Flament, full-stack web developer &amp; UI/UX, independent.</p>
+  <p class="lede rise" data-en="Websites, web apps and custom tools, from mock-up to maintenance." data-fr="Sites, applications web et outils sur mesure, de la maquette à la maintenance.">Websites, web apps and custom tools, from mock-up to maintenance.</p>
+  <a class="cta rise" href="#contact"><span data-en="Start a project" data-fr="Démarrer un projet">Start a project</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+</section>
+
+<section class="sec" id="what" data-node>
+  <h2 class="rise" data-en="What I build" data-fr="Ce que je construis">What I build</h2>
+  <div class="offer">
+    <article class="rise">
+      <h3 data-en="Websites & web apps" data-fr="Sites & applications web">Websites & web apps</h3>
+      <p data-en="From a simple business site to a full application with user accounts, data and an admin area." data-fr="Du site vitrine à l'application complète, avec comptes utilisateurs, données et espace d'administration.">From a simple business site to a full application with user accounts, data and an admin area.</p>
+    </article>
+    <article class="rise">
+      <h3 data-en="Tools & automation" data-fr="Outils & automatisation">Tools & automation</h3>
+      <p data-en="Custom tools that take over repetitive tasks and connect your software." data-fr="Des outils sur mesure qui automatisent les tâches répétitives et relient vos logiciels.">Custom tools that take over repetitive tasks and connect your software.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="work" data-node>
+  <h2 class="rise" data-en="Selected work" data-fr="Réalisations">Selected work</h2>
+  <p class="note rise" data-en="The Caisse Asso and QR Maker screenshots use demo data." data-fr="Les captures de Caisse Asso et de QR Maker utilisent des données de démonstration.">The Caisse Asso and QR Maker screenshots use demo data.</p>
+  <ul class="work">
+    <li class="rise shot" tabindex="0">
+      <div><h3>Plastic Vortex</h3><p data-en="Website for an organisation fighting plastic pollution of rivers and oceans: media pages and dam-visit booking." data-fr="Site d'une organisation de protection des fleuves et océans contre la pollution plastique : pages médias et réservation de visites de barrages.">Website for an organisation fighting plastic pollution of rivers and oceans: media pages and dam-visit booking.</p><a class="more" href="https://www.plasticvortex.co/" target="_blank" rel="noopener" data-en="Visit the site" data-fr="Voir le site">Visit the site</a></div>
+      <img src="assets/work/plastic-vortex.webp" width="960" height="600" loading="lazy" decoding="async" alt="Plastic Vortex home page: a sea turtle underwater and the headline Protéger nos mers et océans commence ici" data-alt-en="Plastic Vortex home page: a sea turtle underwater and the headline Protéger nos mers et océans commence ici" data-alt-fr="Page d'accueil de Plastic Vortex : une tortue de mer sous l'eau et le titre « Protéger nos mers et océans commence ici »">
+    </li>
+    <li class="rise shot" tabindex="0">
+      <div><h3>Caisse Asso</h3><p data-en="A point-of-sale web app for associations: till, parked tickets, kitchen screen, sales, products, clients and reports. It runs in any browser on a phone, tablet or PC, and prints 80 mm tickets." data-fr="Une caisse web pour associations : encaissement, tickets en attente, écran cuisine, ventes, produits, clients et rapports. Elle tourne dans n'importe quel navigateur, sur téléphone, tablette ou PC, et imprime des tickets 80 mm.">A point-of-sale web app for associations: till, parked tickets, kitchen screen, sales, products, clients and reports. It runs in any browser on a phone, tablet or PC, and prints 80 mm tickets.</p></div>
+      <img src="assets/work/caisse.webp" width="960" height="600" loading="lazy" decoding="async" alt="Caisse Asso till screen with product tiles and a receipt on the right" data-alt-en="Caisse Asso till screen with product tiles and a receipt on the right" data-alt-fr="Écran de caisse de Caisse Asso : tuiles de produits et ticket à droite">
+    </li>
+    <li class="rise shot" tabindex="0">
+      <div><h3>QR Maker</h3><p data-en="A desktop app to make QR codes for links, calls, texts, e-mail, contacts, Wi-Fi, places and events. Custom colours and logo, PNG and SVG export." data-fr="Une application de bureau pour créer des QR codes : liens, appels, SMS, e-mail, contacts, Wi-Fi, lieux et événements. Couleurs et logo personnalisables, export PNG et SVG.">A desktop app to make QR codes for links, calls, texts, e-mail, contacts, Wi-Fi, places and events. Custom colours and logo, PNG and SVG export.</p></div>
+      <img src="assets/work/qr-maker.webp" width="960" height="582" loading="lazy" decoding="async" alt="QR Maker window with content type tiles, a QR code preview and colour options" data-alt-en="QR Maker window with content type tiles, a QR code preview and colour options" data-alt-fr="Fenêtre de QR Maker : types de contenu, aperçu du QR code et options de couleur">
+    </li>
+  </ul>
+</section>
+
+<section class="sec" id="how" data-node>
+  <h2 class="rise" data-en="How we work" data-fr="Comment on travaille">How we work</h2>
+    <ol class="steps">
+    <li class="rise"><b>1</b><div><h3 data-en="Understand" data-fr="Cadrer">Understand</h3><p data-en="We define your need and what the finished result should be." data-fr="On définit ensemble votre besoin et le résultat attendu.">We define your need and what the finished result should be.</p></div></li>
+    <li class="rise"><b>2</b><div><h3 data-en="Mock up" data-fr="Maquetter">Mock up</h3><p data-en="A mock-up you can review before development starts." data-fr="Une maquette à valider avant de commencer le développement.">A mock-up you can review before development starts.</p></div></li>
+    <li class="rise"><b>3</b><div><h3 data-en="Build and launch" data-fr="Intégrer et mettre en ligne">Build and launch</h3><p data-en="Development, testing and launch." data-fr="Développement, tests et mise en ligne.">Development, testing and launch.</p></div></li>
+    <li class="rise"><b>4</b><div><h3 data-en="Maintain" data-fr="Maintenir">Maintain</h3><p data-en="Updates, fixes and new features after launch." data-fr="Mises à jour, corrections et nouvelles fonctionnalités après la mise en ligne.">Updates, fixes and new features after launch.</p></div></li>
+  </ol>
+</section>
+
+<section class="sec" id="about" data-node>
+  <h2 class="rise" data-en="About" data-fr="À propos">About</h2>
+  <p class="about rise" data-en="I design, build and maintain websites for clients in many sectors. Before that, nearly three years at a services company, from a React front end to a Java API for a connected cash register." data-fr="Je conçois, réalise et maintiens des sites pour des clients de secteurs variés. Avant cela, près de trois ans en société de services, du frontend React jusqu'à une API Java pour une caisse enregistreuse connectée.">I design, build and maintain websites for clients in many sectors. Before that, nearly three years at a services company, from a React front end to a Java API for a connected cash register.</p>
+  <ul class="stack rise" aria-label="Stack"><li>HTML / CSS / SASS</li><li>JavaScript</li><li>React</li><li>Node.js</li><li>Java</li><li>PostgreSQL / MySQL</li><li>Docker</li><li>Git / GitHub</li><li>Figma</li><li>Netlify</li></ul>
+</section>
+
+<section class="sec contact" id="contact" data-node>
+  <h2 class="rise big" data-en="Got a project?" data-fr="Un projet ?">Got a project?</h2>
+  <p class="lede rise" data-en="Tell me about it and I'll reply by email." data-fr="Parlez-moi de votre projet, je vous réponds par e-mail.">Tell me about it and I'll reply by email.</p>
+  <a class="cta rise" id="mail" href="mailto:tflament@icloud.com?subject=New%20project"><span data-en="Write to me" data-fr="Écrivez-moi">Write to me</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+  <div class="links rise"><a href="mailto:tflament@icloud.com">tflament@icloud.com</a><a href="https://github.com/WalTho" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/flamentthomas/" target="_blank" rel="noopener">LinkedIn</a></div>
+  <p class="where rise" data-en="Based in Marcq-en-Barœul, near Lille, France." data-fr="Basé à Marcq-en-Barœul, près de Lille.">Based in Marcq-en-Barœul, near Lille, France.</p>
+</section>
+
+</main>
+<footer><span id="yr"></span> Thomas Flament</footer>
+<script src="app.js"></script>
+</body>
+</html>
